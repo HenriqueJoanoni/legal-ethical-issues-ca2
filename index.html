@@ -19,71 +19,77 @@
     <a href="#top" class="bar__name">Who takes the blame?</a>
     <nav aria-label="Sections">
       <ul class="bar__links">
-        <li><a href="#cases">The cases</a></li>
-        <li><a href="#shared">Compare</a></li>
-        <li><a href="#blame">Blame</a></li>
+        <li><a href="#cases">Cases</a></li>
+        <li><a href="#theory">Theory</a></li>
         <li><a href="#ethics">Ethics</a></li>
         <li><a href="#law">Law</a></li>
-        <li><a href="#fixes">Fixes</a></li>
-        <li><a href="#verdict">Verdict</a></li>
+        <li><a href="#debate">Debate</a></li>
+        <li><a href="#reflection">Reflection</a></li>
+        <li><a href="#conclusion">Conclusion</a></li>
+        <li><a href="#references">References</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
 
-    <!-- Hero: the two conversations, marked up by a human reviewer -->
+    <!-- ============ 1. Hero: the two conversations ============ -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap">
         <h1 id="hero-title" class="hero__title">When chatbots get it wrong, who takes the blame?</h1>
         <p class="hero__intro">
           Two chatbots gave confident answers that were wrong. One cost a grieving passenger
-          a refund. The other almost sent armed troops onto a foreign ship. Neither machine
-          can be held responsible, so who should be?
+          a refund. The other, run by New York City, told business owners to break the city's own
+          laws. Neither machine can be held responsible, so who should be?
         </p>
 
         <div class="chats">
-          <figure class="chat">
-            <figcaption class="chat__head">
-              <strong>Airline support chat</strong>
-              <span>Air Canada website, November 2022</span>
-            </figcaption>
-            <div class="chat__log">
-              <p class="msg msg--user">My grandmother just passed away. Do you offer bereavement fares?</p>
-              <p class="msg msg--bot">
-                Yes. You can book now and
-                <mark>apply for the reduced bereavement rate within 90 days of the ticket being issued.</mark>
-              </p>
-              <p class="note note--right">Wrong. The airline's own policy page said refunds could not be claimed after travel.</p>
+          <figure class="fig" id="fig-1">
+            <div class="chat">
+              <div class="chat__head">
+                <strong>Airline support chat</strong>
+                <span>Air Canada website, November 2022</span>
+              </div>
+              <div class="chat__log">
+                <p class="msg msg--user">My grandmother just passed away. Do you offer bereavement fares?</p>
+                <p class="msg msg--bot">
+                  Yes. You can book now and
+                  <mark>apply for the reduced bereavement rate within 90 days of the ticket being issued.</mark>
+                </p>
+                <p class="note note--right">Wrong. The airline's own policy page said refunds could not be claimed after travel.</p>
+              </div>
             </div>
+            <figcaption><strong>Figure 1.</strong> Reconstruction of the Air Canada chat, paraphrased from the tribunal decision <a class="cite" href="#ref-moffatt">(Moffatt v Air Canada, 2024)</a>.</figcaption>
           </figure>
 
-          <figure class="chat">
-            <figcaption class="chat__head">
-              <strong>Analyst's AI assistant</strong>
-              <span>US Special Operations Command, spring 2026</span>
-            </figcaption>
-            <div class="chat__log">
-              <p class="msg msg--user">Cross-check this ship's manifest against our signals reporting. Anything of concern?</p>
-              <p class="msg msg--bot">
-                <mark>Several listed items match components used in nuclear weapons programmes.</mark>
-                I have drafted this as a standard intelligence report.
-              </p>
-              <p class="note note--right">Misread the manifest. Caught minutes before the boarding.</p>
+          <figure class="fig" id="fig-2">
+            <div class="chat">
+              <div class="chat__head">
+                <strong>MyCity business chatbot</strong>
+                <span>New York City portal, 2024</span>
+              </div>
+              <div class="chat__log">
+                <p class="msg msg--user">Can I make my store cashless?</p>
+                <p class="msg msg--bot">
+                  <mark>Yes, you can stop accepting cash at your store in New York City.</mark>
+                </p>
+                <p class="note note--right">Wrong. A city law has required shops to take cash since 2020.</p>
+              </div>
             </div>
+            <figcaption><strong>Figure 2.</strong> Reconstruction of one of the MyCity answers documented by journalists <a class="cite" href="#ref-lecher">(Lecher and Honan, 2026)</a>. Not the original wording.</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- The two case files -->
+    <!-- ============ 2. The two cases ============ -->
     <section class="section" id="cases" aria-labelledby="cases-title">
       <div class="wrap">
         <h2 id="cases-title" class="section__title">Two cases, one question</h2>
         <p class="section__lede">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. One case was settled by a tribunal
-          and the other was never tested in any court. Read together, they show the same failure at
-          two very different stakes.
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Introduce the problem: organisations
+          now let chatbots speak for them, and both cases (Figures 1 and 2) show what happens when the
+          answer is wrong. State the question this site answers.
         </p>
 
         <div class="dockets">
@@ -98,46 +104,45 @@
             </dl>
           </a>
 
-          <a class="docket" href="#ship">
+          <a class="docket" href="#nyc">
             <span class="docket__tab">Case 2</span>
-            <h3 class="docket__title">The ship that wasn't</h3>
+            <h3 class="docket__title">NYC's MyCity chatbot</h3>
             <dl class="facts">
-              <div><dt>Where</dt><dd>Middle East, US military</dd></div>
-              <div><dt>Reported</dt><dd>18 September 2026</dd></div>
-              <div><dt>Harm</dt><dd>A near-miss, no shots fired</dd></div>
-              <div><dt>Status</dt><dd><span class="status status--open">No ruling, anonymous sources</span></dd></div>
+              <div><dt>Where</dt><dd>New York City, USA</dd></div>
+              <div><dt>Online</dt><dd>Autumn 2023 to February 2026</dd></div>
+              <div><dt>Harm</dt><dd>Advice to break the law</dd></div>
+              <div><dt>Status</dt><dd><span class="status status--open">Shut down, no ruling</span></dd></div>
             </dl>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- Case 1 -->
+    <!-- ============ 3. Case 1 ============ -->
     <section class="section section--sheet" id="air-canada" aria-labelledby="ac-title">
       <div class="wrap case">
         <div class="case__main">
           <p class="case__label">Case 1</p>
           <h2 id="ac-title" class="section__title">Moffatt v Air Canada</h2>
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Jake Moffatt asked the airline's
-            website chatbot about bereavement fares on the day his grandmother died. He booked on the
-            strength of its answer and later applied for the partial refund it had described.
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Describe what happened: Jake Moffatt
+            asked the airline's chatbot about bereavement fares on the day his grandmother died, booked
+            on the strength of its answer, and later applied for the refund it described
+            <a class="cite" href="#ref-moffatt">(Moffatt v Air Canada, 2024)</a>.
           </p>
           <p>
-            Vivamus eu nibh ut dolor bibendum pulvinar. Air Canada refused, and in the tribunal it
-            argued that the chatbot was responsible for its own actions. Suspendisse potenti.
-            Pellentesque habitant morbi tristique senectus et netus.
+            Vivamus eu nibh ut dolor bibendum pulvinar. Air Canada refused, and argued before the tribunal
+            that the chatbot was responsible for its own actions. Suspendisse potenti.
           </p>
 
           <blockquote class="quote">
             <p>"This is a remarkable submission."</p>
-            <footer>The tribunal, on Air Canada's claim that the chatbot was a separate legal entity</footer>
+            <footer>The tribunal, on Air Canada's claim that the chatbot was a separate legal entity <a class="cite" href="#ref-moffatt">(Moffatt v Air Canada, 2024)</a></footer>
           </blockquote>
 
           <p>
-            Donec faucibus, magna sed vehicula consequat, justo lectus rutrum eros. The tribunal found
-            negligent misrepresentation: the chatbot was part of the airline's website, and the airline
-            was responsible for everything on it.
+            Donec faucibus, magna sed vehicula consequat. Explain the outcome: the chatbot was part of the
+            airline's website, and the airline was responsible for everything on it.
           </p>
         </div>
 
@@ -145,64 +150,79 @@
           <h3 id="ac-time" class="side__title">What happened, in order</h3>
           <ol class="timeline">
             <li><strong>November 2022</strong> Grandmother dies. Moffatt asks the chatbot about bereavement fares.</li>
-            <li><strong>Same day</strong> He books return flights at full price, relying on the answer.</li>
+            <li><strong>Same day</strong> He books flights at full price, relying on the answer.</li>
             <li><strong>Within 90 days</strong> He applies for the partial refund. Air Canada refuses.</li>
             <li><strong>Later</strong> He files a claim with the Civil Resolution Tribunal.</li>
             <li><strong>14 February 2024</strong> The tribunal orders the airline to pay CA$650.88 in damages, plus interest and fees.</li>
           </ol>
-          <a class="source" href="https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html" target="_blank" rel="noopener">Read the decision, 2024 BCCRT 149</a>
         </aside>
       </div>
     </section>
 
-    <!-- Case 2 -->
-    <section class="section" id="ship" aria-labelledby="ship-title">
+    <!-- ============ 4. Case 2 ============ -->
+    <section class="section" id="nyc" aria-labelledby="nyc-title">
       <div class="wrap case">
         <div class="case__main">
           <p class="case__label">Case 2</p>
-          <h2 id="ship-title" class="section__title">The ship that wasn't</h2>
+          <h2 id="nyc-title" class="section__title">NYC's MyCity chatbot</h2>
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. According to CNN's sources, an analyst
-            used an AI chatbot to merge open-source information with classified signals intelligence. It
-            misidentified items on a Chinese ship's cargo manifest as nuclear weapons components.
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Describe what happened: New York City
+            launched an AI chatbot on its official business portal to explain city rules, and journalists
+            found it telling owners they could take workers' tips, refuse cash and turn away tenants with
+            Section 8 housing vouchers, all against the law
+            <a class="cite" href="#ref-lecher">(Lecher and Honan, 2026)</a>.
           </p>
           <p>
-            Vivamus eu nibh ut dolor bibendum pulvinar. The same tool formatted the finding as a standard
-            intelligence report, which was circulated. Officials only noticed AI had been used when they
-            looked again shortly before the boarding.
+            Vivamus eu nibh ut dolor bibendum pulvinar. Explain the response: the mayor said the pilot would
+            improve over time, and instead of fixing it the city added a disclaimer that users had to accept
+            (Figure 3). Note that the harm falls on people who never used the bot: workers and tenants.
           </p>
 
-          <div class="report" role="img" aria-label="Illustration of a partly redacted intelligence report">
-            <p class="report__head">Intelligence report <span class="report__ref">Ref. <span class="redact" style="--w:7ch"></span></span></p>
-            <p>Subject: cargo vessel <span class="redact" style="--w:9ch"></span>, flag of the People's Republic of China.</p>
-            <p>Assessment: manifest lists <span class="redact" style="--w:14ch"></span> consistent with <mark>nuclear weapons programme components</mark>. Confidence <span class="redact" style="--w:5ch"></span>.</p>
-            <p>Recommended action: <span class="redact" style="--w:18ch"></span></p>
-            <p class="note note--report">Drafted by AI. Nobody checked the source.</p>
-          </div>
+          <blockquote class="quote">
+            <p>"The previous administration had an AI chatbot that was functionally unusable."</p>
+            <footer>Mayor Zohran Mamdani, announcing the bot would be shut down <a class="cite" href="#ref-lecher">(Lecher and Honan, 2026)</a></footer>
+          </blockquote>
+
+          <figure class="fig" id="fig-3">
+            <div class="report" role="img" aria-label="Illustration of the warning users had to accept before using the MyCity chatbot">
+              <p class="report__head">Before you start <span class="report__ref">MyCity chatbot</span></p>
+              <p>Ask an NYC government question only.</p>
+              <p><mark>Responses may occasionally produce inaccurate or incomplete content.</mark></p>
+              <p>Do not use its responses as legal or professional advice.</p>
+              <p>☐ I understand and accept these limitations.</p>
+              <p class="note note--report">The bot stays live. The risk moves to the user.</p>
+            </div>
+            <figcaption><strong>Figure 3.</strong> Illustration of the warning added after the errors were reported, using wording quoted by <a class="cite" href="#ref-lecher">Lecher and Honan (2026)</a>. Author's own illustration, not a screenshot.</figcaption>
+          </figure>
+
+          <p class="caveat">
+            <strong>A note on the source.</strong> Lorem ipsum dolor sit amet. No court ruled on this case.
+            The evidence comes from repeated testing by The Markup and THE CITY, and the city never disputed
+            the errors. It shows what happens when the organisation behind the chatbot is the government.
+          </p>
         </div>
 
-        <aside class="case__side" aria-labelledby="ship-time">
-          <h3 id="ship-time" class="side__title">What happened, in order</h3>
+        <aside class="case__side" aria-labelledby="nyc-time">
+          <h3 id="nyc-time" class="side__title">What happened, in order</h3>
           <ol class="timeline">
-            <li><strong>Spring 2026</strong> During the war with Iran, an analyst asks an AI chatbot to cross-check the ship.</li>
-            <li><strong>Analysis</strong> The chatbot misreads the manifest and flags nuclear-linked cargo.</li>
-            <li><strong>Report</strong> AI formats the claim as a standard intelligence report. It is circulated.</li>
-            <li><strong>Operation</strong> Aircraft are airborne and an armed boarding team is ready.</li>
-            <li><strong>Last minute</strong> A closer review finds the AI involvement. The boarding is called off.</li>
-            <li><strong>18 September 2026</strong> CNN reports the incident, citing anonymous sources.</li>
+            <li><strong>Autumn 2023</strong> The  Eric Adams administration launches the chatbot on the MyCity portal, built on Microsoft's cloud platform.</li>
+            <li><strong>March 2024</strong> The Markup and THE CITY show it advising owners to break labour, housing and payment laws.</li>
+            <li><strong>Days later</strong> Mayor  Eric Adams defends it: the problems will be fixed and the pilot will improve.</li>
+            <li><strong>After that</strong> Disclaimers are added. Users must accept the bot's limits before asking anything.</li>
+            <li><strong>January 2026</strong> Mayor Zohran Mamdani calls it "functionally unusable" and lists it as a budget cut.</li>
+            <li><strong>February 2026</strong> The bot is taken down. Its page says the "beta test has ended".</li>
           </ol>
-          <a class="source" href="https://edition.cnn.com/2026/09/18/politics/us-military-ai-false-intelligence-china-ship" target="_blank" rel="noopener">Read the CNN report</a>
         </aside>
       </div>
     </section>
 
-    <!-- Comparison -->
-    <section class="section section--sheet" id="shared" aria-labelledby="shared-title">
+    <!-- ============ 5. Comparison ============ -->
+    <section class="section section--sheet" id="compare" aria-labelledby="compare-title">
       <div class="wrap">
-        <h2 id="shared-title" class="section__title">Same mistake, different stakes</h2>
+        <h2 id="compare-title" class="section__title">Same mistake, different owner</h2>
         <p class="section__lede">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. In both cases, text from a machine
-          became official without anyone checking it.
+          appeared on an official channel and people treated it as official, without anyone checking it.
         </p>
 
         <div class="table-wrap">
@@ -211,29 +231,251 @@
               <tr>
                 <th scope="col"><span class="sr-only">Question</span></th>
                 <th scope="col">Moffatt v Air Canada</th>
-                <th scope="col">The ship that wasn't</th>
+                <th scope="col">NYC's MyCity chatbot</th>
               </tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Setting</th><td data-label="Moffatt v Air Canada">Commercial, consumer</td><td data-label="The ship that wasn't">Military, national security</td></tr>
-              <tr><th scope="row">Who trusted the AI</th><td data-label="Moffatt v Air Canada">A customer outside the company</td><td data-label="The ship that wasn't">An analyst inside the organisation</td></tr>
-              <tr><th scope="row">How the error became official</th><td data-label="Moffatt v Air Canada">Shown on the airline's own website</td><td data-label="The ship that wasn't">Formatted as a standard intelligence report</td></tr>
-              <tr><th scope="row">Harm</th><td data-label="Moffatt v Air Canada">Real but small, about CA$650</td><td data-label="The ship that wasn't">Nearly an armed confrontation</td></tr>
-              <tr><th scope="row">Human check</th><td data-label="Moffatt v Air Canada">None before the customer relied on it</td><td data-label="The ship that wasn't">Worked, but only at the last minute</td></tr>
-              <tr><th scope="row">Accountability</th><td data-label="Moffatt v Air Canada">Decided: the company</td><td data-label="The ship that wasn't">Unresolved</td></tr>
+              <tr><th scope="row">Setting</th><td data-label="Moffatt v Air Canada">Private company, customer service</td><td data-label="NYC's MyCity chatbot">City government, public service</td></tr>
+              <tr><th scope="row">Who trusted the AI</th><td data-label="Moffatt v Air Canada">A customer</td><td data-label="NYC's MyCity chatbot">Business owners checking the law</td></tr>
+              <tr><th scope="row">How the error became official</th><td data-label="Moffatt v Air Canada">Shown on the airline's own website</td><td data-label="NYC's MyCity chatbot">Shown on the city's official business portal</td></tr>
+              <tr><th scope="row">Harm</th><td data-label="Moffatt v Air Canada">Real but small, about CA$650</td><td data-label="NYC's MyCity chatbot">Advice to break the law, at the expense of workers and tenants</td></tr>
+              <tr><th scope="row">Response</th><td data-label="Moffatt v Air Canada">Blamed the chatbot</td><td data-label="NYC's MyCity chatbot">Called it a pilot, added a disclaimer</td></tr>
+              <tr><th scope="row">Accountability</th><td data-label="Moffatt v Air Canada">Decided: the company</td><td data-label="NYC's MyCity chatbot">No ruling, the bot was shut down</td></tr>
             </tbody>
           </table>
         </div>
       </div>
     </section>
 
-    <!-- Who to blame: CSS-only picker -->
-    <section class="section" id="blame" aria-labelledby="blame-title">
+    <!-- ============ 6. Theory: why blame is hard ============ -->
+    <section class="section" id="theory" aria-labelledby="theory-title">
       <div class="wrap">
-        <h2 id="blame-title" class="section__title">Who would you blame?</h2>
+        <h2 id="theory-title" class="section__title">Why blame is hard to place</h2>
+        <p class="section__lede">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Four ideas from research on technology
+          and responsibility explain why both cases end with everyone pointing somewhere else.
+        </p>
+
+        <figure class="fig fig--wide" id="fig-4">
+          <ol class="chain">
+            <li class="chain__step">
+              <strong>Developers</strong>
+              <span>build and train the system</span>
+            </li>
+            <li class="chain__step">
+              <strong>Organisation</strong>
+              <span>decides to deploy it</span>
+            </li>
+            <li class="chain__step chain__step--ai">
+              <strong>AI system</strong>
+              <span>produces the wrong answer</span>
+              <em class="chain__tag">Responsibility gap</em>
+            </li>
+            <li class="chain__step chain__step--human">
+              <strong>Human at the end</strong>
+              <span>customer or business owner relies on it</span>
+              <em class="chain__tag">Moral crumple zone</em>
+            </li>
+            <li class="chain__step chain__step--harm">
+              <strong>Harm</strong>
+              <span>a lost refund, a broken law</span>
+            </li>
+          </ol>
+          <p class="chain__span">Many hands: responsibility is spread across every step</p>
+          <figcaption><strong>Figure 4.</strong> The chain between an AI answer and its consequence, with the theories below mapped onto it. Author's own diagram.</figcaption>
+        </figure>
+
+        <div class="ideas">
+          <article class="idea">
+            <h3 class="idea__title">The responsibility gap</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. When a learning system acts in ways
+              its makers could not fully predict, nobody seems to meet the conditions for blame
+              <a class="cite" href="#ref-matthias">(Matthias, 2004)</a>. Air Canada's defence relied on this gap, and so
+              did New York's promise that the bot would "improve over time".
+            </p>
+          </article>
+          <article class="idea">
+            <h3 class="idea__title">The problem of many hands</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. In computerised systems,
+              responsibility is spread across so many people that it becomes easy for each to deny it
+              <a class="cite" href="#ref-nissenbaum">(Nissenbaum, 1996)</a>. Figure 4 shows those hands.
+            </p>
+          </article>
+          <article class="idea">
+            <h3 class="idea__title">The moral crumple zone</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. When automated systems fail, the
+              human closest to the machine tends to absorb the blame, protecting the system and its makers
+              <a class="cite" href="#ref-elish">(Elish, 2019)</a>. A business owner fined for following the city's
+              own chatbot in Case 2 would sit exactly here.
+            </p>
+          </article>
+          <article class="idea">
+            <h3 class="idea__title">Automation bias</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. People tend to trust automated output
+              and check it less than they should
+              <a class="cite" href="#ref-parasuraman">(Parasuraman and Manzey, 2010)</a>. It explains why the
+              customer and the business owners acted on the answer, especially when it came from an official site.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. Ethical frameworks ============ -->
+    <section class="section section--sheet" id="ethics" aria-labelledby="ethics-title">
+      <div class="wrap">
+        <h2 id="ethics-title" class="section__title">Four ways to judge it</h2>
+        <p class="section__lede">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Each framework asks a different
+          question. Applied to both cases, they reach a surprisingly similar answer.
+        </p>
+
+        <div class="frameworks">
+          <article class="framework">
+            <div class="framework__head">
+              <h3 class="framework__title">Deontology</h3>
+              <p class="framework__q">Did the organisation fail a duty, whatever the outcome?</p>
+            </div>
+            <p class="framework__core">Lorem ipsum dolor sit amet. Core idea: some duties hold regardless of consequences (Kant). Explain the duty to tell the truth and not to use people merely as a means.</p>
+            <div class="framework__cases">
+              <p><strong>Case 1.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. The duty to give accurate information belongs to the airline, not to its software.</p>
+              <p><strong>Case 2.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. A city has a duty to state its own laws truthfully. A disclaimer does not cancel that duty.</p>
+            </div>
+            <p class="framework__verdict">Handing the task to a machine does not hand over the duty.</p>
+          </article>
+
+          <article class="framework">
+            <div class="framework__head">
+              <h3 class="framework__title">Utilitarianism</h3>
+              <p class="framework__q">Do the benefits outweigh the harms?</p>
+            </div>
+            <p class="framework__core">Lorem ipsum dolor sit amet. Core idea: the right action produces the greatest good for the greatest number (Mill). Explain how to weigh speed and savings against harm.</p>
+            <div class="framework__cases">
+              <p><strong>Case 1.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Thousands of quick answers against one wrong one: is the balance still positive?</p>
+              <p><strong>Case 2.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Faster answers for owners against lost tips for workers and refused homes for tenants. The people who pay are not the people who benefit.</p>
+            </div>
+            <p class="framework__verdict">A fast answer is worth little when it is wrong about the law.</p>
+          </article>
+
+          <article class="framework">
+            <div class="framework__head">
+              <h3 class="framework__title">Relativism</h3>
+              <p class="framework__q">Does the right standard depend on the context?</p>
+            </div>
+            <p class="framework__core">Lorem ipsum dolor sit amet. Core idea: moral standards vary between cultures and settings. Explain what this view adds and where it falls short.</p>
+            <div class="framework__cases">
+              <p><strong>Case 1.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Commercial norms accept some error in customer service.</p>
+              <p><strong>Case 2.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. A government that writes and enforces the law is usually held to a higher standard than a shop. Should one standard apply to both?</p>
+            </div>
+            <p class="framework__verdict">Context changes the stakes, not who is responsible.</p>
+          </article>
+
+          <article class="framework">
+            <div class="framework__head">
+              <h3 class="framework__title">Professional ethics</h3>
+              <p class="framework__q">What do computing professionals owe the public?</p>
+            </div>
+            <p class="framework__core">
+              Lorem ipsum dolor sit amet. The ACM Code asks professionals to avoid harm, be honest about
+              a system's limits, and evaluate its risks thoroughly
+              <a class="cite" href="#ref-acm">(ACM, 2018)</a>.
+            </p>
+            <div class="framework__cases">
+              <p><strong>Case 1.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Were the chatbot's limits tested and disclosed before release?</p>
+              <p><strong>Case 2.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Releasing a "pilot" to the public and answering known errors with a warning instead of a fix.</p>
+            </div>
+            <p class="framework__verdict">Testing and honest labelling are part of the job.</p>
+          </article>
+        </div>
+
+        <div class="agree">
+          <h3 class="agree__title">Where the frameworks agree</h3>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Despite starting from different
+            questions, all four point to the organisation that chose to deploy the system, and to the
+            missing human check. Summarise the convergence here.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. Law ============ -->
+    <section class="section" id="law" aria-labelledby="law-title">
+      <div class="wrap narrow">
+        <h2 id="law-title" class="section__title">What the law says</h2>
+        <p class="section__lede">
+          The legal analysis follows Moffatt, under British Columbia law. The NYC case never reached a
+          court, but it raises a question Moffatt does not: what happens when the wrong advice about the
+          law comes from the government itself?
+        </p>
+        <dl class="law">
+          <div>
+            <dt>Negligent misrepresentation</dt>
+            <dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit. The airline owed a duty of care, the chatbot's statement was inaccurate, and Moffatt reasonably relied on it <a class="cite" href="#ref-moffatt">(Moffatt v Air Canada, 2024)</a>.</dd>
+          </div>
+          <div>
+            <dt>One website, one company</dt>
+            <dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Information from a chatbot carries the same weight as a static page on the same site.</dd>
+          </div>
+          <div>
+            <dt>Consumer expectations</dt>
+            <dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit. A customer should not have to work out which part of an official channel is telling the truth.</dd>
+          </div>
+          <div>
+            <dt>When the government gets it wrong</dt>
+            <dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Not knowing the law is rarely a defence, even when the wrong answer came from the city. Discuss what that means for a business owner who followed the MyCity bot, and why the city faced no penalty.</dd>
+          </div>
+        </dl>
+
+        <aside class="callout" aria-labelledby="eu-title">
+          <h3 id="eu-title" class="callout__title">Would it be different in Ireland?</h3>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Under the EU AI Act, people must be
+            told when they are interacting with an AI system
+            <a class="cite" href="#ref-euaiact">(European Union, 2024)</a>. Discuss whether disclosure alone
+            would have helped Moffatt, and what it leaves unsolved.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ 9. Debate: the other side + blame picker ============ -->
+    <section class="section section--sheet" id="debate" aria-labelledby="debate-title">
+      <div class="wrap">
+        <h2 id="debate-title" class="section__title">The case for the other side</h2>
+        <p class="section__lede">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. The strongest arguments against
+          blaming the organisation, and why they do not fully hold.
+        </p>
+
+        <div class="counters">
+          <article class="counter">
+            <h3 class="counter__claim">"The correct policy was on the website."</h3>
+            <p class="counter__reply">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Respond: why should a customer trust one page over another on the same site?</p>
+          </article>
+          <!-- The next two claims echo a reader exchange under PCMag's coverage of the NYC bot. Quoting it directly would need a 9th reference. -->
+          <article class="counter">
+            <h3 class="counter__claim">"Nobody should get a free pass for trusting an unreliable program."</h3>
+            <p class="counter__reply">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Respond: agreed, but the city released the program on its official portal. Putting all the blame on the user is the moral crumple zone <a class="cite" href="#ref-elish">(Elish, 2019)</a>.</p>
+          </article>
+          <article class="counter">
+            <h3 class="counter__claim">"Strict liability would stop companies using useful AI."</h3>
+            <p class="counter__reply">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Respond: responsibility for reasonable care is not the same as liability for every error.</p>
+          </article>
+          <article class="counter">
+            <h3 class="counter__claim">"It was a pilot, and users were warned."</h3>
+            <p class="counter__reply">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Respond: the warning (Figure 3) came after the errors were found, and the bot kept answering. A label moves the risk onto users without reducing it.</p>
+          </article>
+        </div>
+
+        <h3 id="blame-title" class="sub__title">Who would you blame?</h3>
         <p class="section__lede">Pick one to see how the argument holds up in each case.</p>
 
-        <form class="blame" onsubmit="return false">
+        <form class="blame" onsubmit="return false" aria-labelledby="blame-title">
           <fieldset class="blame__choices">
             <legend class="sr-only">Who is responsible?</legend>
             <input type="radio" name="blame" id="b-bot" class="sr-only" />
@@ -250,34 +492,34 @@
             <p class="blame__empty">Nothing picked yet.</p>
 
             <div class="answer" data-for="b-bot">
-              <h3 class="answer__title">The chatbot</h3>
+              <h4 class="answer__title">The chatbot</h4>
               <div class="answer__cols">
-                <p><strong>In Moffatt.</strong> Lorem ipsum dolor sit amet. The tribunal rejected this outright: a chatbot is not a legal person and cannot carry liability.</p>
-                <p><strong>In the ship case.</strong> Lorem ipsum dolor sit amet. A tool cannot be disciplined, court-martialled or made to explain itself.</p>
+                <p><strong>In Moffatt.</strong> Lorem ipsum dolor sit amet. The tribunal rejected this outright: a chatbot is not a legal person.</p>
+                <p><strong>In the NYC case.</strong> Lorem ipsum dolor sit amet. "It will improve over time" treats the bot as the one that has to learn. This is the responsibility gap <a class="cite" href="#ref-matthias">(Matthias, 2004)</a>.</p>
               </div>
             </div>
 
             <div class="answer" data-for="b-dev">
-              <h3 class="answer__title">The people who built it</h3>
+              <h4 class="answer__title">The people who built it</h4>
               <div class="answer__cols">
-                <p><strong>In Moffatt.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Professional duty to test and monitor before release.</p>
-                <p><strong>In the ship case.</strong> Lorem ipsum dolor sit amet. The tool has not been publicly identified, so it is unclear who built it.</p>
+                <p><strong>In Moffatt.</strong> Lorem ipsum dolor sit amet. A professional duty to test before release <a class="cite" href="#ref-acm">(ACM, 2018)</a>.</p>
+                <p><strong>In the NYC case.</strong> Lorem ipsum dolor sit amet. Built on Microsoft's cloud platform with outside contractors: many hands <a class="cite" href="#ref-nissenbaum">(Nissenbaum, 1996)</a>.</p>
               </div>
             </div>
 
             <div class="answer" data-for="b-org">
-              <h3 class="answer__title">The organisation that used it</h3>
+              <h4 class="answer__title">The organisation that used it</h4>
               <div class="answer__cols">
-                <p><strong>In Moffatt.</strong> Lorem ipsum dolor sit amet. This is where the tribunal placed responsibility: the chatbot was part of the airline's website.</p>
-                <p><strong>In the ship case.</strong> Lorem ipsum dolor sit amet. The Pentagon promoted AI to speed up decisions; did its processes allow unchecked AI reports?</p>
+                <p><strong>In Moffatt.</strong> Lorem ipsum dolor sit amet. This is where the tribunal placed responsibility.</p>
+                <p><strong>In the NYC case.</strong> Lorem ipsum dolor sit amet. The city chose to publish it, kept it live after the errors were found, and in the end shut it down.</p>
               </div>
             </div>
 
             <div class="answer" data-for="b-user">
-              <h3 class="answer__title">The person who relied on it</h3>
+              <h4 class="answer__title">The person who relied on it</h4>
               <div class="answer__cols">
-                <p><strong>In Moffatt.</strong> Lorem ipsum dolor sit amet. Customers should not have to double-check an official channel against another page on the same site.</p>
-                <p><strong>In the ship case.</strong> Lorem ipsum dolor sit amet. A trained analyst passed AI output on as their own work, which is a professional failure.</p>
+                <p><strong>In Moffatt.</strong> Lorem ipsum dolor sit amet. Customers should not have to double-check an official channel.</p>
+                <p><strong>In the NYC case.</strong> Lorem ipsum dolor sit amet. Owners are expected to know the law, but automation bias <a class="cite" href="#ref-parasuraman">(Parasuraman and Manzey, 2010)</a> is strongest when the source is official.</p>
               </div>
             </div>
           </div>
@@ -285,64 +527,18 @@
       </div>
     </section>
 
-    <!-- Ethics -->
-    <section class="section section--sheet" id="ethics" aria-labelledby="ethics-title">
-      <div class="wrap">
-        <h2 id="ethics-title" class="section__title">Three ways to judge it</h2>
-        <div class="lenses">
-          <article class="lens">
-            <h3 class="lens__title">Deontology</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. The duty to give accurate information belongs to the organisation. Handing the task to software does not hand over the duty.</p>
-          </article>
-          <article class="lens">
-            <h3 class="lens__title">Utilitarianism</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fast answers help many people, but the balance changes as the possible harm grows, from a refund to a war.</p>
-          </article>
-          <article class="lens">
-            <h3 class="lens__title">Professional ethics</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Testing, monitoring and honest labelling of AI output are part of the job, for the developer and for the analyst.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Law (Moffatt only: one jurisdiction) -->
-    <section class="section" id="law" aria-labelledby="law-title">
-      <div class="wrap narrow">
-        <h2 id="law-title" class="section__title">What the law says</h2>
-        <p class="section__lede">
-          The legal analysis follows Moffatt, under British Columbia law. The military case has no
-          ruling, so it is discussed on ethical grounds only.
-        </p>
-        <dl class="law">
-          <div>
-            <dt>Negligent misrepresentation</dt>
-            <dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit. The airline owed a duty of care, the chatbot's statement was inaccurate, and Moffatt reasonably relied on it.</dd>
-          </div>
-          <div>
-            <dt>One website, one company</dt>
-            <dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Information from a chatbot carries the same weight as a static page on the same site.</dd>
-          </div>
-          <div>
-            <dt>Consumer expectations</dt>
-            <dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit. A customer should not have to work out which part of an official channel is telling the truth.</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- Fixes -->
-    <section class="section section--sheet" id="fixes" aria-labelledby="fixes-title">
+    <!-- ============ 10. Fixes ============ -->
+    <section class="section" id="fixes" aria-labelledby="fixes-title">
       <div class="wrap">
         <h2 id="fixes-title" class="section__title">What should change</h2>
         <div class="fixes">
           <article class="fix">
             <h3 class="fix__title">A human checks what matters</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Refund rules, legal advice and intelligence that could lead to force need a person to sign off before anyone acts on them.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Refund rules and anything about what the law allows need a person to sign off before the answer goes live.</p>
           </article>
           <article class="fix">
-            <h3 class="fix__title">AI output is labelled as AI output</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. The ship report looked like any other report. Readers deserve to know when a machine wrote what they are reading.</p>
+            <h3 class="fix__title">A warning is not a fix</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Users should know when they are talking to AI, but the warning in Figure 3 did not make the answers any less wrong. If a tool cannot be trusted, it should not be live.</p>
           </article>
           <article class="fix">
             <h3 class="fix__title">Systems are tested against real questions</h3>
@@ -352,11 +548,28 @@
       </div>
     </section>
 
-    <!-- Verdict, set as an order -->
-    <section class="section" id="verdict" aria-labelledby="verdict-title">
+    <!-- ============ 11. Personal reflection ============ -->
+    <section class="section section--sheet" id="reflection" aria-labelledby="reflection-title">
+      <div class="wrap narrow">
+        <h2 id="reflection-title" class="section__title">What this means for me as a developer</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Reflect personally: how researching
+          these cases changed your view, and what you would do differently when building or deploying an
+          AI feature.
+        </p>
+        <p>
+          Vivamus eu nibh ut dolor bibendum pulvinar. Connect to responsible computing practice: testing,
+          honest labelling, escalation to a human, and refusing to ship when the risk is too high.
+        </p>
+        <p class="note note--block">Lorem ipsum: one sentence you would want to remember from this project.</p>
+      </div>
+    </section>
+
+    <!-- ============ 12. Conclusion ============ -->
+    <section class="section" id="conclusion" aria-labelledby="conclusion-title">
       <div class="wrap narrow">
         <article class="order">
-          <h2 id="verdict-title" class="order__title">My answer</h2>
+          <h2 id="conclusion-title" class="order__title">My answer</h2>
           <p>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. A chatbot is a tool, not a person.
             The organisation that chooses to let it speak should answer for what it says, provided it
@@ -369,21 +582,47 @@
         </article>
       </div>
     </section>
+
+    <!-- ============ 13. About this design ============ -->
+    <section class="section section--sheet" id="about" aria-labelledby="about-title">
+      <div class="wrap narrow">
+        <h2 id="about-title" class="section__title">About this design</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Explain the design choice: the machine's
+          text is set in a plain typeface, while the human corrections use <mark>highlighter</mark> and
+          <span class="note note--inline">handwriting</span>. The page shows the human check that was
+          missing in both cases.
+        </p>
+        <p>
+          Vivamus eu nibh ut dolor bibendum pulvinar. Mention the other choices: the case-file layout,
+          the annotated warning notice, and the blame picker that asks the reader to decide.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 14. References (Harvard) ============ -->
+    <section class="section" id="references" aria-labelledby="references-title">
+      <div class="wrap narrow">
+        <h2 id="references-title" class="section__title">References</h2>
+        <ul class="refs">
+          <li id="ref-acm">ACM (2018) <em>ACM Code of Ethics and Professional Conduct</em>. Available at: <a href="https://www.acm.org/code-of-ethics" target="_blank" rel="noopener">https://www.acm.org/code-of-ethics</a> (Accessed: DD Month 2026).</li>
+          <li id="ref-elish">Elish, M.C. (2019) 'Moral crumple zones: Cautionary tales in human-robot interaction', <em>Engaging Science, Technology, and Society</em>, 5, pp. 40–60. doi: <a href="https://doi.org/10.17351/ests2019.260" target="_blank" rel="noopener">10.17351/ests2019.260</a>.</li>
+          <li id="ref-euaiact">European Union (2024) <em>Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)</em>, Article 50. Available at: <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">https://eur-lex.europa.eu/eli/reg/2024/1689/oj</a> (Accessed: DD Month 2026).</li>
+          <li id="ref-lecher">Lecher, C. and Honan, K. (2026) 'Mamdani to kill the NYC AI chatbot we caught telling businesses to break the law', <em>The Markup</em>, 30 January. Available at: <a href="https://themarkup.org/artificial-intelligence/2026/01/30/mamdani-to-kill-the-nyc-ai-chatbot-we-caught-telling-businesses-to-break-the-law" target="_blank" rel="noopener">https://themarkup.org/artificial-intelligence/2026/01/30/mamdani-to-kill-the-nyc-ai-chatbot-we-caught-telling-businesses-to-break-the-law</a> (Accessed: DD Month 2026).</li>
+          <li id="ref-matthias">Matthias, A. (2004) 'The responsibility gap: Ascribing responsibility for the actions of learning automata', <em>Ethics and Information Technology</em>, 6(3), pp. 175–183. doi: <a href="https://doi.org/10.1007/s10676-004-3422-1" target="_blank" rel="noopener">10.1007/s10676-004-3422-1</a>.</li>
+          <li id="ref-moffatt"><em>Moffatt v. Air Canada</em> (2024) BCCRT 149. Available at: <a href="https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html" target="_blank" rel="noopener">https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html</a> (Accessed: DD Month 2026).</li>
+          <li id="ref-nissenbaum">Nissenbaum, H. (1996) 'Accountability in a computerized society', <em>Science and Engineering Ethics</em>, 2(1), pp. 25–42. doi: <a href="https://doi.org/10.1007/BF02639315" target="_blank" rel="noopener">10.1007/BF02639315</a>.</li>
+          <li id="ref-parasuraman">Parasuraman, R. and Manzey, D.H. (2010) 'Complacency and bias in human use of automation: An attentional integration', <em>Human Factors</em>, 52(3), pp. 381–410. doi: <a href="https://doi.org/10.1177/0018720810376055" target="_blank" rel="noopener">10.1177/0018720810376055</a>.</li>
+        </ul>
+      </div>
+    </section>
   </main>
 
   <footer class="foot">
-    <div class="wrap foot__grid">
-      <div>
-        <h2 class="foot__title">Sources</h2>
-        <ol class="foot__sources">
-          <li><a href="https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html" target="_blank" rel="noopener">Moffatt v Air Canada, 2024 BCCRT 149</a> (CanLII)</li>
-          <li><a href="https://edition.cnn.com/2026/09/18/politics/us-military-ai-false-intelligence-china-ship" target="_blank" rel="noopener">US military AI produced false intelligence on Chinese ship</a> (CNN, 18 September 2026)</li>
-          <li><a href="https://thedefensepost.com/2026/09/21/us-ai-error-chinese-ship/" target="_blank" rel="noopener">AI error and the Chinese ship</a> (The Defense Post, 21 September 2026)</li>
-        </ol>
-      </div>
+    <div class="wrap">
       <p class="foot__about">
-        Written for CA2, Legal and Ethical Issues in Computing, DkIT. Body text is placeholder
-        lorem ipsum until the final draft.
+        Written for CA2, Legal and Ethical Issues in Computing, DkIT. Figures 1–4 are the author's own
+        reconstructions and illustrations.
       </p>
     </div>
   </footer>
