@@ -38,9 +38,12 @@
       <div class="wrap">
         <h1 id="hero-title" class="hero__title">When chatbots get it wrong, who takes the blame?</h1>
         <p class="hero__intro">
-          Two chatbots gave confident answers that were wrong. One cost a grieving passenger
-          a refund. The other, run by New York City, told business owners to break the city's own
-          laws. Neither machine can be held responsible, so who should be?
+          Organisations increasingly use chatbots to answer routine questions and save time. However, when those answers are wrong, they can affect people's money, rights and access to services.
+          In the Air Canada case, the airline's chatbot gave a passenger incorrect information about whether they could claim a bereavement fare after booking.
+          New York City's MyCity chatbot also gave business owners incorrect guidance about what the law required.
+          These cases raise a central question. Who should be held responsible for harm caused by an AI-generated answer?
+          This page argues that the organisations deploying these systems bear primary responsibility, because they choose to use them and decide how they are presented and supervised.
+          The ethical frameworks and legal duties discussed below help explain why.
         </p>
 
         <div class="chats">
@@ -87,9 +90,13 @@
       <div class="wrap">
         <h2 id="cases-title" class="section__title">Two cases, one question</h2>
         <p class="section__lede">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Introduce the problem: organisations
-          now let chatbots speak for them, and both cases (Figures 1 and 2) show what happens when the
-          answer is wrong. State the question this site answers.
+          The two cases also ended very differently. Air Canada, a private company, was taken to a tribunal and had to pay.
+          New York City's chatbot, run by the city government, never went to court. It stayed online for almost two years
+          after its errors were reported, and was then switched off as part of budget cuts
+          <a class="cite" href="#ref-lecher">(Lecher and Honan, 2026)</a>.
+          That left a question open, which one reader put simply under the news coverage. If you follow the chatbot's
+          advice and break the law, do you get a "free pass"
+          <a class="cite" href="#ref-dierkdk">(Dierkdk, 2024)</a>?
         </p>
 
         <div class="dockets">
@@ -125,14 +132,17 @@
           <p class="case__label">Case 1</p>
           <h2 id="ac-title" class="section__title">Moffatt v Air Canada</h2>
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Describe what happened: Jake Moffatt
-            asked the airline's chatbot about bereavement fares on the day his grandmother died, booked
-            on the strength of its answer, and later applied for the refund it described
-            <a class="cite" href="#ref-moffatt">(Moffatt v Air Canada, 2024)</a>.
+            On 11 November 2022, Jake Moffatt's grandmother died in Ontario. That same day, Moffatt visited Air Canada's
+            website to book a flight from Vancouver to Toronto and asked its support chatbot about bereavement fares. The
+            chatbot said they could book at the normal price and ask for the reduced rate within 90 days (Figure 1).
+            Moffatt trusted the answer, paid around CA$1,630 for the two flights and sent the refund request less than a
+            week later <a class="cite" href="#ref-moffatt">(Moffatt v Air Canada, 2024)</a>.
           </p>
           <p>
-            Vivamus eu nibh ut dolor bibendum pulvinar. Air Canada refused, and argued before the tribunal
-            that the chatbot was responsible for its own actions. Suspendisse potenti.
+            Air Canada said no. Its "Bereavement travel" page, which the chatbot itself linked to, said the discount could
+            not be claimed after travel. In February 2023, an Air Canada employee admitted the chatbot had used "misleading
+            words", but the airline still refused to pay. At the tribunal, it went further and argued that it could not be
+            held responsible for what its chatbot said.
           </p>
 
           <blockquote class="quote">
@@ -141,19 +151,22 @@
           </blockquote>
 
           <p>
-            Donec faucibus, magna sed vehicula consequat. Explain the outcome: the chatbot was part of the
-            airline's website, and the airline was responsible for everything on it.
+            The tribunal disagreed. It said the chatbot was simply part of Air Canada's website, and the company was
+            responsible for all the information on it, whether it came from a normal page or a chatbot. It also asked why
+            a customer should have to double-check one part of the website against another. Air Canada was found liable
+            for negligent misrepresentation and ordered to pay CA$812.02 in damages, interest and fees
+            <a class="cite" href="#ref-moffatt">(Moffatt v Air Canada, 2024)</a>.
           </p>
         </div>
 
         <aside class="case__side" aria-labelledby="ac-time">
           <h3 id="ac-time" class="side__title">What happened, in order</h3>
           <ol class="timeline">
-            <li><strong>November 2022</strong> Grandmother dies. Moffatt asks the chatbot about bereavement fares.</li>
-            <li><strong>Same day</strong> He books flights at full price, relying on the answer.</li>
-            <li><strong>Within 90 days</strong> He applies for the partial refund. Air Canada refuses.</li>
-            <li><strong>Later</strong> He files a claim with the Civil Resolution Tribunal.</li>
-            <li><strong>14 February 2024</strong> The tribunal orders the airline to pay CA$650.88 in damages, plus interest and fees.</li>
+            <li><strong>11 November 2022</strong> Moffatt's grandmother dies. Moffatt asks the chatbot about bereavement fares and books a flight to Toronto.</li>
+            <li><strong>16 November</strong> Moffatt books the return flight, still relying on the chatbot's answer.</li>
+            <li><strong>17 November</strong> Moffatt sends the first refund request, well within the 90 days.</li>
+            <li><strong>February 2023</strong> Air Canada admits the chatbot used "misleading words" but still refuses to pay.</li>
+            <li><strong>14 February 2024</strong> The tribunal orders Air Canada to pay CA$812.02 in damages, interest and fees.</li>
           </ol>
         </aside>
       </div>
@@ -166,16 +179,21 @@
           <p class="case__label">Case 2</p>
           <h2 id="nyc-title" class="section__title">NYC's MyCity chatbot</h2>
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Describe what happened: New York City
-            launched an AI chatbot on its official business portal to explain city rules, and journalists
-            found it telling owners they could take workers' tips, refuse cash and turn away tenants with
-            Section 8 housing vouchers, all against the law
-            <a class="cite" href="#ref-lecher">(Lecher and Honan, 2026)</a>.
+            In autumn 2023, New York City added an AI chatbot to MyCity, its official website for business owners. It was
+            meant to give them a quick and easy way to check city rules. In March 2024, journalists from The Markup and
+            THE CITY tested it and found answers that would lead businesses to break the law. It said landlords could turn
+            away tenants with Section 8 housing vouchers, that shops could refuse to take cash, even though the city had
+            banned this in 2020, and that employers could take a cut of their workers' tips. It did not even know the
+            minimum wage <a class="cite" href="#ref-lecher">(Lecher and Honan, 2026)</a>.
           </p>
           <p>
-            Vivamus eu nibh ut dolor bibendum pulvinar. Explain the response: the mayor said the pilot would
-            improve over time, and instead of fixing it the city added a disclaimer that users had to accept
-            (Figure 3). Note that the harm falls on people who never used the bot: workers and tenants.
+            The city did not take the bot down. Mayor Eric Adams promised to fix the problems and said New York would have
+            "the best chatbot system on the globe". What the city actually did was add warnings telling people not to use
+            the answers as legal advice, and make them accept the bot's limits before using it (Figure 3). Some answers
+            improved, but the bot stayed online for almost two more years, until the new mayor, Zohran Mamdani, cut it to
+            save money. It was switched off in February 2026
+            <a class="cite" href="#ref-lecher">(Lecher and Honan, 2026)</a>. The people most at risk were not only the
+            owners who used it, but also the workers and tenants who never asked it anything.
           </p>
 
           <blockquote class="quote">
@@ -194,23 +212,17 @@
             </div>
             <figcaption><strong>Figure 3.</strong> Illustration of the warning added after the errors were reported, using wording quoted by <a class="cite" href="#ref-lecher">Lecher and Honan (2026)</a>. Author's own illustration, not a screenshot.</figcaption>
           </figure>
-
-          <p class="caveat">
-            <strong>A note on the source.</strong> Lorem ipsum dolor sit amet. No court ruled on this case.
-            The evidence comes from repeated testing by The Markup and THE CITY, and the city never disputed
-            the errors. It shows what happens when the organisation behind the chatbot is the government.
-          </p>
         </div>
 
         <aside class="case__side" aria-labelledby="nyc-time">
           <h3 id="nyc-time" class="side__title">What happened, in order</h3>
           <ol class="timeline">
-            <li><strong>Autumn 2023</strong> The  Eric Adams administration launches the chatbot on the MyCity portal, built on Microsoft's cloud platform.</li>
+            <li><strong>Autumn 2023</strong> The Eric Adams administration launches the chatbot on the MyCity portal, built on Microsoft's cloud platform.</li>
             <li><strong>March 2024</strong> The Markup and THE CITY show it advising owners to break labour, housing and payment laws.</li>
-            <li><strong>Days later</strong> Mayor  Eric Adams defends it: the problems will be fixed and the pilot will improve.</li>
+            <li><strong>After the report</strong> Mayor Eric Adams defends it and says the problems will be fixed and the pilot will improve.</li>
             <li><strong>After that</strong> Disclaimers are added. Users must accept the bot's limits before asking anything.</li>
             <li><strong>January 2026</strong> Mayor Zohran Mamdani calls it "functionally unusable" and lists it as a budget cut.</li>
-            <li><strong>February 2026</strong> The bot is taken down. Its page says the "beta test has ended".</li>
+            <li><strong>4 February 2026</strong> The bot is taken down. Its page says the "beta test has ended".</li>
           </ol>
         </aside>
       </div>
@@ -221,8 +233,11 @@
       <div class="wrap">
         <h2 id="compare-title" class="section__title">Same mistake, different owner</h2>
         <p class="section__lede">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. In both cases, text from a machine
-          appeared on an official channel and people treated it as official, without anyone checking it.
+          Side by side, the two cases look very similar. In both, a chatbot gave a wrong answer on an official website,
+          and people had every reason to trust it because of where it appeared. Both organisations also reacted in a
+          similar way. Instead of taking responsibility straight away, they pushed the problem somewhere else. Air Canada
+          blamed the chatbot, and New York City added a warning that put the risk on the user. The main difference is who
+          was behind the bot, and that only one case ended with someone being held responsible.
         </p>
 
         <div class="table-wrap">
@@ -239,7 +254,7 @@
               <tr><th scope="row">Who trusted the AI</th><td data-label="Moffatt v Air Canada">A customer</td><td data-label="NYC's MyCity chatbot">Business owners checking the law</td></tr>
               <tr><th scope="row">How the error became official</th><td data-label="Moffatt v Air Canada">Shown on the airline's own website</td><td data-label="NYC's MyCity chatbot">Shown on the city's official business portal</td></tr>
               <tr><th scope="row">Harm</th><td data-label="Moffatt v Air Canada">Real but small, about CA$650</td><td data-label="NYC's MyCity chatbot">Advice to break the law, at the expense of workers and tenants</td></tr>
-              <tr><th scope="row">Response</th><td data-label="Moffatt v Air Canada">Blamed the chatbot</td><td data-label="NYC's MyCity chatbot">Called it a pilot, added a disclaimer</td></tr>
+              <tr><th scope="row">Response</th><td data-label="Moffatt v Air Canada">Blamed the chatbot</td><td data-label="NYC's MyCity chatbot">Promised to fix it, added a warning</td></tr>
               <tr><th scope="row">Accountability</th><td data-label="Moffatt v Air Canada">Decided: the company</td><td data-label="NYC's MyCity chatbot">No ruling, the bot was shut down</td></tr>
             </tbody>
           </table>
@@ -252,8 +267,10 @@
       <div class="wrap">
         <h2 id="theory-title" class="section__title">Why blame is hard to place</h2>
         <p class="section__lede">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Four ideas from research on technology
-          and responsibility explain why both cases end with everyone pointing somewhere else.
+          Both organisations tried to put the blame somewhere else, and that is not unusual. People who study
+          technology and responsibility have described this problem for years. Four of their ideas help explain
+          why, when an AI gets something wrong, it is so easy for everyone to point at someone else.
+          Figure 4 shows where each idea fits.
         </p>
 
         <figure class="fig fig--wide" id="fig-4">
@@ -289,36 +306,44 @@
           <article class="idea">
             <h3 class="idea__title">The responsibility gap</h3>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. When a learning system acts in ways
-              its makers could not fully predict, nobody seems to meet the conditions for blame
-              <a class="cite" href="#ref-matthias">(Matthias, 2004)</a>. Air Canada's defence relied on this gap, and so
-              did New York's promise that the bot would "improve over time".
+              Matthias argues that machines that learn create a gap. The people who make them cannot fully predict
+              what they will say, so it can seem that nobody is to blame when they get it wrong
+              <a class="cite" href="#ref-matthias">(Matthias, 2004)</a>. Air Canada tried to use this gap when it said
+              the chatbot was responsible for its own words, and the tribunal did not accept it. New York's answer
+              was different but had the same effect. The city promised the errors would be fixed, while the bot
+              stayed online and kept answering.
             </p>
           </article>
           <article class="idea">
             <h3 class="idea__title">The problem of many hands</h3>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. In computerised systems,
-              responsibility is spread across so many people that it becomes easy for each to deny it
-              <a class="cite" href="#ref-nissenbaum">(Nissenbaum, 1996)</a>. Figure 4 shows those hands.
+              Nissenbaum points out that computer systems are made by many people, such as designers, programmers,
+              managers, the organisation that buys the system and the staff who run it. When something goes wrong,
+              each of them can say it was someone else's part
+              <a class="cite" href="#ref-nissenbaum">(Nissenbaum, 1996)</a>. Figure 4 shows those hands. In both
+              cases the public only saw the last step, the chatbot, but every step before it was a human decision.
             </p>
           </article>
           <article class="idea">
             <h3 class="idea__title">The moral crumple zone</h3>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. When automated systems fail, the
-              human closest to the machine tends to absorb the blame, protecting the system and its makers
-              <a class="cite" href="#ref-elish">(Elish, 2019)</a>. A business owner fined for following the city's
-              own chatbot in Case 2 would sit exactly here.
+              Elish compares this to the crumple zone of a car, the part that takes the damage in a crash so the
+              rest of the car is protected. When an automated system fails, the person closest to it often takes the
+              blame in the same way <a class="cite" href="#ref-elish">(Elish, 2019)</a>. Air Canada tried this when it
+              said Moffatt could have found the right rules on another page. New York did the same with its warning
+              (Figure 3). By asking users to accept that answers might be wrong, it moved the risk onto them. A
+              business owner who followed the bot and broke the law would be the one left with the damage.
             </p>
           </article>
           <article class="idea">
             <h3 class="idea__title">Automation bias</h3>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. People tend to trust automated output
-              and check it less than they should
-              <a class="cite" href="#ref-parasuraman">(Parasuraman and Manzey, 2010)</a>. It explains why the
-              customer and the business owners acted on the answer, especially when it came from an official site.
+              People tend to trust what an automated system tells them and check it less than they should, and
+              this happens to experts as well as beginners
+              <a class="cite" href="#ref-parasuraman">(Parasuraman and Manzey, 2010)</a>. The risk is higher when the
+              system looks official. Moffatt was on the airline's own website, and New York's bot was on a city
+              government site. Checking the answer somewhere else would have felt unnecessary, which is why the
+              organisation, not the user, is in the best place to catch the mistake.
             </p>
           </article>
         </div>
@@ -330,8 +355,9 @@
       <div class="wrap">
         <h2 id="ethics-title" class="section__title">Four ways to judge it</h2>
         <p class="section__lede">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Each framework asks a different
-          question. Applied to both cases, they reach a surprisingly similar answer.
+          Theories explain why blame gets lost. Ethical frameworks help decide where it should land. Each of the
+          four below asks a different question, but when they are applied to both cases, they reach a very similar
+          answer.
         </p>
 
         <div class="frameworks">
@@ -340,10 +366,10 @@
               <h3 class="framework__title">Deontology</h3>
               <p class="framework__q">Did the organisation fail a duty, whatever the outcome?</p>
             </div>
-            <p class="framework__core">Lorem ipsum dolor sit amet. Core idea: some duties hold regardless of consequences (Kant). Explain the duty to tell the truth and not to use people merely as a means.</p>
+            <p class="framework__core">Deontology, linked mainly to Kant, says some duties must be kept no matter what happens as a result. Two of them matter here. One is the duty to tell the truth, and the other is the duty not to treat people only as a means to an end. A duty belongs to a person or an organisation, so it cannot be passed to a tool.</p>
             <div class="framework__cases">
-              <p><strong>Case 1.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. The duty to give accurate information belongs to the airline, not to its software.</p>
-              <p><strong>Case 2.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. A city has a duty to state its own laws truthfully. A disclaimer does not cancel that duty.</p>
+              <p><strong>Case 1.</strong> Air Canada had a duty to give its customers correct information about its own fares. Using a chatbot to answer was its choice, so the duty stayed with the airline. Saying the bot was responsible for itself was a way of avoiding that duty.</p>
+              <p><strong>Case 2.</strong> A city has a duty to explain its own laws truthfully, especially to the people it expects to obey them. A warning that answers might be wrong does not cancel that duty. It only admits the duty was not being met.</p>
             </div>
             <p class="framework__verdict">Handing the task to a machine does not hand over the duty.</p>
           </article>
@@ -353,10 +379,10 @@
               <h3 class="framework__title">Utilitarianism</h3>
               <p class="framework__q">Do the benefits outweigh the harms?</p>
             </div>
-            <p class="framework__core">Lorem ipsum dolor sit amet. Core idea: the right action produces the greatest good for the greatest number (Mill). Explain how to weigh speed and savings against harm.</p>
+            <p class="framework__core">Utilitarianism, linked mainly to Mill, judges an action by its results, so the right choice is the one that brings the most good to the most people. A chatbot can bring real benefits, such as fast answers at any hour and lower costs. These have to be weighed against the harm its mistakes cause.</p>
             <div class="framework__cases">
-              <p><strong>Case 1.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Thousands of quick answers against one wrong one: is the balance still positive?</p>
-              <p><strong>Case 2.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Faster answers for owners against lost tips for workers and refused homes for tenants. The people who pay are not the people who benefit.</p>
+              <p><strong>Case 1.</strong> Thousands of correct quick answers could outweigh one wrong one. But if companies could deny what their bots say, nobody could trust any answer they got online, and that loss would affect everyone. Holding Air Canada responsible protects the benefit itself.</p>
+              <p><strong>Case 2.</strong> Business owners got quick answers, but the people at risk were others, such as workers who could lose part of their tips and tenants who could be refused a home. The people who might pay the cost were not the people who used the bot, which makes the balance much harder to defend.</p>
             </div>
             <p class="framework__verdict">A fast answer is worth little when it is wrong about the law.</p>
           </article>
@@ -366,10 +392,10 @@
               <h3 class="framework__title">Relativism</h3>
               <p class="framework__q">Does the right standard depend on the context?</p>
             </div>
-            <p class="framework__core">Lorem ipsum dolor sit amet. Core idea: moral standards vary between cultures and settings. Explain what this view adds and where it falls short.</p>
+            <p class="framework__core">Relativism says that what is right depends on the culture or the setting. It reminds us that different situations come with different expectations. Its weakness is that it can make almost anything acceptable if it is common enough, so it helps more in judging how serious a mistake is than in deciding who is to blame.</p>
             <div class="framework__cases">
-              <p><strong>Case 1.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Commercial norms accept some error in customer service.</p>
-              <p><strong>Case 2.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. A government that writes and enforces the law is usually held to a higher standard than a shop. Should one standard apply to both?</p>
+              <p><strong>Case 1.</strong> In business, people accept that customer service sometimes gets things wrong. Even so, customers expect a company to stand by what its own website says, and the tribunal shared that expectation.</p>
+              <p><strong>Case 2.</strong> A government that writes and enforces the law is usually held to a higher standard than a shop. If the city's own tool gets the law wrong, the setting makes the mistake more serious, not less.</p>
             </div>
             <p class="framework__verdict">Context changes the stakes, not who is responsible.</p>
           </article>
@@ -380,13 +406,14 @@
               <p class="framework__q">What do computing professionals owe the public?</p>
             </div>
             <p class="framework__core">
-              Lorem ipsum dolor sit amet. The ACM Code asks professionals to avoid harm, be honest about
-              a system's limits, and evaluate its risks thoroughly
+              The ACM Code of Ethics tells computing professionals to avoid harm (1.2), to be honest about what a system
+              can and cannot do (1.3), and to evaluate its risks thoroughly (2.5). It also asks for extra care with
+              systems that become part of public services (3.7)
               <a class="cite" href="#ref-acm">(ACM, 2018)</a>.
             </p>
             <div class="framework__cases">
-              <p><strong>Case 1.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Were the chatbot's limits tested and disclosed before release?</p>
-              <p><strong>Case 2.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Releasing a "pilot" to the public and answering known errors with a warning instead of a fix.</p>
+              <p><strong>Case 1.</strong> The decision does not say how Air Canada tested its chatbot. What it shows is that the bot gave a rule that was wrong, on a topic where a mistake would cost a grieving customer money. That is the kind of risk 2.5 expects to be found before release.</p>
+              <p><strong>Case 2.</strong> The city released a test version to the public and kept it running after its errors were known, adding a warning instead of a fix. Under 1.3 and 3.7, a public service has to be honest about its limits and safe before people rely on it, not after.</p>
             </div>
             <p class="framework__verdict">Testing and honest labelling are part of the job.</p>
           </article>
@@ -395,9 +422,10 @@
         <div class="agree">
           <h3 class="agree__title">Where the frameworks agree</h3>
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Despite starting from different
-            questions, all four point to the organisation that chose to deploy the system, and to the
-            missing human check. Summarise the convergence here.
+            The four frameworks start from different questions, but they end in the same place. The duty, the cost,
+            the higher standard and the professional care all lead back to the organisation that chose to put the
+            chatbot in front of the public. They also point to the same missing step, because nobody checked the answers that
+            mattered before people relied on them.
           </p>
         </div>
       </div>
@@ -409,35 +437,38 @@
         <h2 id="law-title" class="section__title">What the law says</h2>
         <p class="section__lede">
           The legal analysis follows Moffatt, under British Columbia law. The NYC case never reached a
-          court, but it raises a question Moffatt does not: what happens when the wrong advice about the
+          court, but it raises a question Moffatt does not. What happens when the wrong advice about the
           law comes from the government itself?
         </p>
         <dl class="law">
           <div>
             <dt>Negligent misrepresentation</dt>
-            <dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit. The airline owed a duty of care, the chatbot's statement was inaccurate, and Moffatt reasonably relied on it <a class="cite" href="#ref-moffatt">(Moffatt v Air Canada, 2024)</a>.</dd>
+            <dd>Moffatt won on a claim called negligent misrepresentation. To win it, a person has to show that the company owed them a duty of care, that what it told them was wrong, that the company was careless in saying it, and that they reasonably relied on it and lost money as a result. The tribunal found all of these. As a service provider, Air Canada owed its customers reasonable care to make sure its chatbot was accurate, and it did not take that care <a class="cite" href="#ref-moffatt">(Moffatt v Air Canada, 2024)</a>.</dd>
           </div>
           <div>
             <dt>One website, one company</dt>
-            <dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Information from a chatbot carries the same weight as a static page on the same site.</dd>
+            <dd>Air Canada's main defence was that the chatbot was separate from the company. The tribunal rejected this quickly. A chatbot may be interactive, but it is still just part of Air Canada's website, and the company is responsible for everything on it. It makes no difference whether the information comes from a normal page or from a bot.</dd>
           </div>
           <div>
             <dt>Consumer expectations</dt>
-            <dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit. A customer should not have to work out which part of an official channel is telling the truth.</dd>
+            <dd>Air Canada also argued that Moffatt could have found the right rules on its "Bereavement travel" page. The tribunal asked why that page should be trusted more than the chatbot. A customer has no way of knowing that one part of a company's website is correct and another is not, so they should not have to check one against the other.</dd>
           </div>
           <div>
             <dt>When the government gets it wrong</dt>
-            <dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Not knowing the law is rarely a defence, even when the wrong answer came from the city. Discuss what that means for a business owner who followed the MyCity bot, and why the city faced no penalty.</dd>
+            <dd>In most legal systems, not knowing the law is not a defence. A business owner who followed MyCity's advice and stopped accepting cash would still be breaking the city's law, even though the wrong answer came from the city itself. No one took the city to court, so there is no ruling on whether it could be held responsible. If someone had, the warning in Figure 3 would most likely have been its first defence. This is the "free pass" question from the start of this page, and in this case nobody got an answer.</dd>
           </div>
         </dl>
 
         <aside class="callout" aria-labelledby="eu-title">
           <h3 id="eu-title" class="callout__title">Would it be different in Ireland?</h3>
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Under the EU AI Act, people must be
-            told when they are interacting with an AI system
-            <a class="cite" href="#ref-euaiact">(European Union, 2024)</a>. Discuss whether disclosure alone
-            would have helped Moffatt, and what it leaves unsolved.
+            In Ireland, the EU AI Act applies directly. Its transparency rule says people must be told when they are
+            talking to an AI system, unless it is already obvious
+            <a class="cite" href="#ref-euaiact">(European Union, 2024)</a>. This would not have helped Moffatt, who
+            knew they were using a chatbot. It would not have helped the MyCity users either, because the city already said it
+            was an AI and added warnings, and the bot still gave the wrong law. Telling people they are talking to an AI
+            does not make its answers correct, and it does not say who pays when they are wrong. That question is still
+            left to ordinary national law, as it was in Moffatt.
           </p>
         </aside>
       </div>
@@ -448,27 +479,27 @@
       <div class="wrap">
         <h2 id="debate-title" class="section__title">The case for the other side</h2>
         <p class="section__lede">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. The strongest arguments against
-          blaming the organisation, and why they do not fully hold.
+          A fair argument has to look at the other side. These are the strongest reasons not to put the blame on the
+          organisation, and the reasons why, in these two cases, they do not fully hold.
         </p>
 
         <div class="counters">
           <article class="counter">
             <h3 class="counter__claim">"The correct policy was on the website."</h3>
-            <p class="counter__reply">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Respond: why should a customer trust one page over another on the same site?</p>
+            <p class="counter__reply">This is Air Canada's best point, because the chatbot even linked to the right page. But the bot's own answer said something different from the page it linked to. When a customer asks a direct question and gets a direct answer, it is reasonable to trust the answer. Making both say the same thing was easy for the airline and impossible for the customer.</p>
           </article>
-          <!-- The next two claims echo a reader exchange under PCMag's coverage of the NYC bot. Quoting it directly would need a 9th reference. -->
+          <!-- The next two claims echo a reader exchange under PCMag's coverage of the NYC bot. Dierkdk is cited in #cases; quoting mach37 here would need a 10th reference. -->
           <article class="counter">
             <h3 class="counter__claim">"Nobody should get a free pass for trusting an unreliable program."</h3>
-            <p class="counter__reply">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Respond: agreed, but the city released the program on its official portal. Putting all the blame on the user is the moral crumple zone <a class="cite" href="#ref-elish">(Elish, 2019)</a>.</p>
+            <p class="counter__reply">This is partly true. Business owners are expected to know the law, and they should not follow any tool blindly. But the city did not just allow an unreliable program to exist. It built one, put it on its official website and told people to use it. Putting all the blame on the user protects the people who made that choice, which is exactly the moral crumple zone <a class="cite" href="#ref-elish">(Elish, 2019)</a>. Workers and tenants who were affected by the wrong advice never used the bot at all.</p>
           </article>
           <article class="counter">
             <h3 class="counter__claim">"Strict liability would stop companies using useful AI."</h3>
-            <p class="counter__reply">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Respond: responsibility for reasonable care is not the same as liability for every error.</p>
+            <p class="counter__reply">Moffatt was not a case of strict liability. The tribunal did not say a company must pay for every mistake its chatbot makes. It said Air Canada had to take reasonable care, and it did not. Companies can still use chatbots. What they cannot do is let them answer questions about money or the law without checking those answers first.</p>
           </article>
           <article class="counter">
             <h3 class="counter__claim">"It was a pilot, and users were warned."</h3>
-            <p class="counter__reply">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Respond: the warning (Figure 3) came after the errors were found, and the bot kept answering. A label moves the risk onto users without reducing it.</p>
+            <p class="counter__reply">The warnings in Figure 3 were added after the errors were reported, and the bot kept answering in the meantime. Calling a public service a test does not make it less official to the people using it. A warning moves the risk onto users, but it does not make the answers any more correct.</p>
           </article>
         </div>
 
@@ -494,32 +525,32 @@
             <div class="answer" data-for="b-bot">
               <h4 class="answer__title">The chatbot</h4>
               <div class="answer__cols">
-                <p><strong>In Moffatt.</strong> Lorem ipsum dolor sit amet. The tribunal rejected this outright: a chatbot is not a legal person.</p>
-                <p><strong>In the NYC case.</strong> Lorem ipsum dolor sit amet. "It will improve over time" treats the bot as the one that has to learn. This is the responsibility gap <a class="cite" href="#ref-matthias">(Matthias, 2004)</a>.</p>
+                <p><strong>In Moffatt.</strong> Air Canada suggested the chatbot was responsible for its own words. The tribunal rejected this and said the bot was just part of Air Canada's website, not something separate that could take the blame.</p>
+                <p><strong>In the NYC case.</strong> Promising the bot will be fixed while it stays online treats the bot as the one that has to learn. This is the responsibility gap <a class="cite" href="#ref-matthias">(Matthias, 2004)</a>. A program cannot be punished or pay anyone back, so blaming it leaves the harm with nobody.</p>
               </div>
             </div>
 
             <div class="answer" data-for="b-dev">
               <h4 class="answer__title">The people who built it</h4>
               <div class="answer__cols">
-                <p><strong>In Moffatt.</strong> Lorem ipsum dolor sit amet. A professional duty to test before release <a class="cite" href="#ref-acm">(ACM, 2018)</a>.</p>
-                <p><strong>In the NYC case.</strong> Lorem ipsum dolor sit amet. Built on Microsoft's cloud platform with outside contractors: many hands <a class="cite" href="#ref-nissenbaum">(Nissenbaum, 1996)</a>.</p>
+                <p><strong>In Moffatt.</strong> The decision never says who built the chatbot, and it did not need to. The customer only dealt with Air Canada. Developers still have a professional duty to test what they build <a class="cite" href="#ref-acm">(ACM, 2018)</a>, but the organisation that releases the system answers to the public.</p>
+                <p><strong>In the NYC case.</strong> The bot was built on Microsoft's cloud platform and the project relied on outside contractors <a class="cite" href="#ref-lecher">(Lecher and Honan, 2026)</a>. With so many hands involved, it is easy for each to point at the next <a class="cite" href="#ref-nissenbaum">(Nissenbaum, 1996)</a>.</p>
               </div>
             </div>
 
             <div class="answer" data-for="b-org">
               <h4 class="answer__title">The organisation that used it</h4>
               <div class="answer__cols">
-                <p><strong>In Moffatt.</strong> Lorem ipsum dolor sit amet. This is where the tribunal placed responsibility.</p>
-                <p><strong>In the NYC case.</strong> Lorem ipsum dolor sit amet. The city chose to publish it, kept it live after the errors were found, and in the end shut it down.</p>
+                <p><strong>In Moffatt.</strong> This is where the tribunal placed responsibility. Air Canada chose to use the chatbot, controlled what it said, and was the only party that could have checked it.</p>
+                <p><strong>In the NYC case.</strong> The city chose to publish the bot, kept it online after the errors were found, and in the end shut it down. Every important decision about it was the city's.</p>
               </div>
             </div>
 
             <div class="answer" data-for="b-user">
               <h4 class="answer__title">The person who relied on it</h4>
               <div class="answer__cols">
-                <p><strong>In Moffatt.</strong> Lorem ipsum dolor sit amet. Customers should not have to double-check an official channel.</p>
-                <p><strong>In the NYC case.</strong> Lorem ipsum dolor sit amet. Owners are expected to know the law, but automation bias <a class="cite" href="#ref-parasuraman">(Parasuraman and Manzey, 2010)</a> is strongest when the source is official.</p>
+                <p><strong>In Moffatt.</strong> Moffatt asked a clear question on the airline's own website and acted on the answer. Customers should not have to double-check an official channel.</p>
+                <p><strong>In the NYC case.</strong> Owners are expected to know the law, but automation bias <a class="cite" href="#ref-parasuraman">(Parasuraman and Manzey, 2010)</a> is strongest when the source is official. Some responsibility is fair. All of it is not.</p>
               </div>
             </div>
           </div>
@@ -534,15 +565,15 @@
         <div class="fixes">
           <article class="fix">
             <h3 class="fix__title">A human checks what matters</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Refund rules and anything about what the law allows need a person to sign off before the answer goes live.</p>
+            <p>A chatbot writes its answers on the spot, so nobody can approve each one in advance. What an organisation can do is decide which topics are too important to leave to the bot. For refunds, fees or what the law allows, the bot should show the official rule word for word or pass the question to a person. One named person or team should also be responsible for what the bot says, so the blame cannot be spread across many hands <a class="cite" href="#ref-nissenbaum">(Nissenbaum, 1996)</a>.</p>
           </article>
           <article class="fix">
             <h3 class="fix__title">A warning is not a fix</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Users should know when they are talking to AI, but the warning in Figure 3 did not make the answers any less wrong. If a tool cannot be trusted, it should not be live.</p>
+            <p>Users should always know when they are talking to an AI, as the EU AI Act requires. But when a bot is found to give wrong answers, the response should be to stop it answering those questions until it is fixed, not to add a warning and leave it running. New York did the opposite and kept the bot online for almost two more years.</p>
           </article>
           <article class="fix">
             <h3 class="fix__title">Systems are tested against real questions</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Run the bot against the questions that cost money or lives when answered wrongly, log failures and fix them.</p>
+            <p>The Markup found MyCity's errors simply by asking it the questions real business owners would ask <a class="cite" href="#ref-lecher">(Lecher and Honan, 2026)</a>. The city could have done that before release. Organisations should test their bots against the questions where a wrong answer costs money or breaks the law, keep a record of every mistake, and test again after every change. This is the thorough evaluation the ACM Code expects <a class="cite" href="#ref-acm">(ACM, 2018)</a>.</p>
           </article>
         </div>
       </div>
@@ -553,15 +584,25 @@
       <div class="wrap narrow">
         <h2 id="reflection-title" class="section__title">What this means for me as a developer</h2>
         <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Reflect personally: how researching
-          these cases changed your view, and what you would do differently when building or deploying an
-          AI feature.
+          Before this project, I saw a chatbot giving a wrong answer as a technical problem, a bug the developers would
+          fix later. These two cases changed my mind. Neither mistake was hard to find, and journalists found New York's
+          just by asking the bot ordinary questions. The harm came from people who put the bot in front of the public
+          without checking it. I use AI tools almost every day when I code, and I have seen them confidently suggest a
+          function that is out of date or a library that does not exist. I usually notice, but a customer or a small
+          business owner may not know enough to doubt the answer. No amount of training can make a chatbot right every
+          time, so anyone who deploys one has to decide what happens when it is wrong.
         </p>
         <p>
-          Vivamus eu nibh ut dolor bibendum pulvinar. Connect to responsible computing practice: testing,
-          honest labelling, escalation to a human, and refusing to ship when the risk is too high.
+          If I build an AI feature in the future, I want to make that decision at the start. I would pick out the
+          questions it must never get wrong and have it give the official answer for those, or hand them to a person. I
+          would also test it with the questions real users ask, including the hard ones, and make the interface honest
+          about what it cannot do <a class="cite" href="#ref-acm">(ACM, 2018)</a>. In a team, I would be one of
+          Nissenbaum's many hands <a class="cite" href="#ref-nissenbaum">(Nissenbaum, 1996)</a>, and I could easily tell
+          myself that the decision to release was someone else's. The ACM Code says it would still be mine. I expect the
+          hardest part will be saying a feature is not ready when there is pressure to ship it. After these cases, "we
+          will fix it later" does not seem good enough to me when someone else pays for the mistake.
         </p>
-        <p class="note note--block">Lorem ipsum: one sentence you would want to remember from this project.</p>
+        <p class="note note--block">A chatbot speaks for whoever puts it online.</p>
       </div>
     </section>
 
@@ -571,13 +612,18 @@
         <article class="order">
           <h2 id="conclusion-title" class="order__title">My answer</h2>
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. A chatbot is a tool, not a person.
-            The organisation that chooses to let it speak should answer for what it says, provided it
-            could reasonably have prevented the mistake, corrected it, or helped the person affected.
+            A chatbot is a tool, not a person. It cannot be punished, it cannot apologise and it cannot pay anyone back.
+            The organisation that chooses to let it speak should answer for what it says, as long as it could reasonably
+            have prevented the mistake, corrected it, or helped the person affected. In both cases it could have done all
+            three. This does not mean users carry no responsibility at all, but it does mean they should not carry the most.
           </p>
           <p>
-            Vivamus eu nibh ut dolor bibendum pulvinar. Suspendisse potenti. Pellentesque habitant morbi
-            tristique senectus et netus et malesuada fames ac turpis egestas.
+            The two cases show what happens when this is applied and when it is not. Air Canada was held responsible and
+            had to pay. New York City never was. Its bot gave wrong advice about the law for almost two years and was then
+            switched off to save money, not because anyone was held to account. So, to the question asked at the start of
+            this page, the answer is no. Nobody who follows a chatbot should get a free pass, but neither should the
+            organisation that put it there. If a chatbot is allowed to speak for an organisation, the organisation has to
+            stand behind what it says.
           </p>
         </article>
       </div>
@@ -588,14 +634,19 @@
       <div class="wrap narrow">
         <h2 id="about-title" class="section__title">About this design</h2>
         <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Explain the design choice: the machine's
-          text is set in a plain typeface, while the human corrections use <mark>highlighter</mark> and
-          <span class="note note--inline">handwriting</span>. The page shows the human check that was
-          missing in both cases.
+          The page is designed to look like a chatbot transcript that a person has checked. The machine's words are set
+          in a plain, neutral typeface. The human corrections use <mark>highlighter</mark> and
+          <span class="note note--inline">handwriting</span>, the way someone would mark up a printed page. This is the
+          main idea of the site. In both cases, the missing step was a person reading what the bot said and correcting it
+          before anyone relied on it. Here, that step is visible on every screen.
         </p>
         <p>
-          Vivamus eu nibh ut dolor bibendum pulvinar. Mention the other choices: the case-file layout,
-          the annotated warning notice, and the blame picker that asks the reader to decide.
+          The other choices follow the same idea. The two cases are laid out like case files, with a timeline and the key
+          facts side by side, so they can be compared quickly. The city's warning in Figure 3 is shown as a real notice
+          with a correction written over it, to show how little it changed. The blame picker asks the reader to decide
+          before seeing the argument, because the question is meant to be answered, not just read. The site is built with
+          plain HTML and CSS only, with no JavaScript, so it loads quickly, works on a phone, and the blame picker can
+          still be used with a keyboard.
         </p>
       </div>
     </section>
@@ -605,14 +656,15 @@
       <div class="wrap narrow">
         <h2 id="references-title" class="section__title">References</h2>
         <ul class="refs">
-          <li id="ref-acm">ACM (2018) <em>ACM Code of Ethics and Professional Conduct</em>. Available at: <a href="https://www.acm.org/code-of-ethics" target="_blank" rel="noopener">https://www.acm.org/code-of-ethics</a> (Accessed: DD Month 2026).</li>
-          <li id="ref-elish">Elish, M.C. (2019) 'Moral crumple zones: Cautionary tales in human-robot interaction', <em>Engaging Science, Technology, and Society</em>, 5, pp. 40–60. doi: <a href="https://doi.org/10.17351/ests2019.260" target="_blank" rel="noopener">10.17351/ests2019.260</a>.</li>
-          <li id="ref-euaiact">European Union (2024) <em>Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)</em>, Article 50. Available at: <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">https://eur-lex.europa.eu/eli/reg/2024/1689/oj</a> (Accessed: DD Month 2026).</li>
-          <li id="ref-lecher">Lecher, C. and Honan, K. (2026) 'Mamdani to kill the NYC AI chatbot we caught telling businesses to break the law', <em>The Markup</em>, 30 January. Available at: <a href="https://themarkup.org/artificial-intelligence/2026/01/30/mamdani-to-kill-the-nyc-ai-chatbot-we-caught-telling-businesses-to-break-the-law" target="_blank" rel="noopener">https://themarkup.org/artificial-intelligence/2026/01/30/mamdani-to-kill-the-nyc-ai-chatbot-we-caught-telling-businesses-to-break-the-law</a> (Accessed: DD Month 2026).</li>
-          <li id="ref-matthias">Matthias, A. (2004) 'The responsibility gap: Ascribing responsibility for the actions of learning automata', <em>Ethics and Information Technology</em>, 6(3), pp. 175–183. doi: <a href="https://doi.org/10.1007/s10676-004-3422-1" target="_blank" rel="noopener">10.1007/s10676-004-3422-1</a>.</li>
-          <li id="ref-moffatt"><em>Moffatt v. Air Canada</em> (2024) BCCRT 149. Available at: <a href="https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html" target="_blank" rel="noopener">https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html</a> (Accessed: DD Month 2026).</li>
-          <li id="ref-nissenbaum">Nissenbaum, H. (1996) 'Accountability in a computerized society', <em>Science and Engineering Ethics</em>, 2(1), pp. 25–42. doi: <a href="https://doi.org/10.1007/BF02639315" target="_blank" rel="noopener">10.1007/BF02639315</a>.</li>
-          <li id="ref-parasuraman">Parasuraman, R. and Manzey, D.H. (2010) 'Complacency and bias in human use of automation: An attentional integration', <em>Human Factors</em>, 52(3), pp. 381–410. doi: <a href="https://doi.org/10.1177/0018720810376055" target="_blank" rel="noopener">10.1177/0018720810376055</a>.</li>
+          <li id="ref-acm">ACM (2018) <em>ACM Code of Ethics and Professional Conduct</em>. Available at: <a href="https://www.acm.org/code-of-ethics" target="_blank" rel="noopener">https://www.acm.org/code-of-ethics</a> (Accessed: 25 October 2026).</li>
+          <li id="ref-dierkdk">Dierkdk (2024) Comment on 'NYC's business chatbot is telling users to break the law', <em>PCMag UK</em>, 31 March. Available at: <a href="https://uk.pcmag.com/ai/151660/nycs-business-chatbot-is-telling-users-to-break-the-law" target="_blank" rel="noopener">https://uk.pcmag.com/ai/151660/nycs-business-chatbot-is-telling-users-to-break-the-law</a> (Accessed: 27 November 2026).</li>
+          <li id="ref-elish">Elish, M.C. (2019) 'Moral crumple zones: Cautionary tales in human-robot interaction', <em>Engaging Science, Technology, and Society</em>, 5, pp. 40–60. Available at: <a href="https://estsjournal.org/index.php/ests/article/view/260" target="_blank" rel="noopener">https://estsjournal.org/index.php/ests/article/view/260</a> (Accessed: 2 December 2026).</li>
+          <li id="ref-euaiact">European Union (2024) <em>Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)</em>, Article 50. Available at: <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">https://eur-lex.europa.eu/eli/reg/2024/1689/oj</a> (Accessed: 30 October 2026).</li>
+          <li id="ref-lecher">Lecher, C. and Honan, K. (2026) 'Mamdani to kill the NYC AI chatbot we caught telling businesses to break the law', <em>The Markup</em>, 30 January. Available at: <a href="https://themarkup.org/artificial-intelligence/2026/01/30/mamdani-to-kill-the-nyc-ai-chatbot-we-caught-telling-businesses-to-break-the-law" target="_blank" rel="noopener">https://themarkup.org/artificial-intelligence/2026/01/30/mamdani-to-kill-the-nyc-ai-chatbot-we-caught-telling-businesses-to-break-the-law</a> (Accessed: 20 November 2026).</li>
+          <li id="ref-matthias">Matthias, A. (2004) 'The responsibility gap: Ascribing responsibility for the actions of learning automata', <em>Ethics and Information Technology</em>, 6(3), pp. 175–183. Available at: <a href="https://link.springer.com/article/10.1007/s10676-004-3422-1" target="_blank" rel="noopener">https://link.springer.com/article/10.1007/s10676-004-3422-1</a> (Accessed: 2 December 2026).</li>
+          <li id="ref-moffatt"><em>Moffatt v. Air Canada</em> (2024) BCCRT 149. Available at: <a href="https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html" target="_blank" rel="noopener">https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html</a> (Accessed: 22 September 2026).</li>
+          <li id="ref-nissenbaum">Nissenbaum, H. (1996) 'Accountability in a computerized society', <em>Science and Engineering Ethics</em>, 2(1), pp. 25–42. Available at: <a href="https://link.springer.com/article/10.1007/BF02639315" target="_blank" rel="noopener">https://link.springer.com/article/10.1007/BF02639315</a> (Accessed: 2 December 2026).</li>
+          <li id="ref-parasuraman">Parasuraman, R. and Manzey, D.H. (2010) 'Complacency and bias in human use of automation: An attentional integration', <em>Human Factors</em>, 52(3), pp. 381–410. Available at: <a href="https://pubmed.ncbi.nlm.nih.gov/21077562/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/21077562/</a> (Accessed: 2 December 2026).</li>
         </ul>
       </div>
     </section>
